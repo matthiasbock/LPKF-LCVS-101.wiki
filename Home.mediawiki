@@ -1,4 +1,5 @@
-== G code ==
+== Simplified G code ==
+G code is a standardized command set for the control of CNC machines.
 At first the following commands need to be implemented:
 
 === find zero ===
@@ -10,11 +11,11 @@ At first the following commands need to be implemented:
     return error
  X = 0
 
-== goto relative X/Y ==
+=== goto relative X/Y ===
 * quite self-explaining ...
 
-== tool up ==
+=== tool up ===
 * quite self-explaining ...
 
-== tool down ==
+=== tool down ===
 * quite self-explaining ...
