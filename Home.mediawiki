@@ -1,6 +1,20 @@
 == G code ==
-at first we need to support the following commands:
-* find zero
-* goto relative X/Y
-* tool up
-* tool down
+At first the following commands need to be implemented:
+
+=== find zero ===
+ steps = 0
+ while (not Xmin) or (steps > stepmax):
+    decrease(X)
+    steps += 1
+ if (steps > stepmax):
+    return error
+ X = 0
+
+== goto relative X/Y ==
+* quite self-explaining ...
+
+== tool up ==
+* quite self-explaining ...
+
+== tool down ==
+* quite self-explaining ...
