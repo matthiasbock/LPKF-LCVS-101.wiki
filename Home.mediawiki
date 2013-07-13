@@ -19,3 +19,7 @@ At first the following commands need to be implemented:
 
 === tool down ===
 * quite self-explaining ...
+
+== Arduino multi-tasking ==
+* http://playground.arduino.cc/Main/MsTimer2
+* http://forum.arduino.cc/index.php/topic,41460.0.html
