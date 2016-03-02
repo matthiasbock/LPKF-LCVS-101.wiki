@@ -1,3 +1,6 @@
+== [[Spindle inverter]] ==
+see dedicated page
+
 == Simplified G code ==
 G code is a standardized command set for the control of CNC machines.
 At first the following commands need to be implemented:
